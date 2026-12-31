@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+  <name>S@rgento</name>
+  <coder>Saraiva</coder>
+  <version>0.3.0</version>
+  <release_date>20261231</release_date>
+  <short_description>Resgate no morro e na enchente</short_description>
+  <long_description>O sargento S@raiva, do Corpo de Bombeiros, usa uma mochila voadora para resgatar moradores no morro e na enchente.
+
+Versão em construção: missões 1 e 3, no morro, com jato, cargas, bichos e vidas.
+
+Wiimote deitado:
+Direcional: andar, voar (cima) e descer mais rápido (baixo)
+2: jato d'água; nos menus, confirmar
+1: pôr uma carga no chão
++: pausar
+HOME: sair</long_description>
+  <ahb_access/>
+</app>
