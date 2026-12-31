@@ -2,7 +2,7 @@
 
 Situação em 31/12/2026, no fim do dia. Para retomar: "Leia sargento/CONTINUIDADE.md e continue".
 
-Leia também `prompts/sargento-bootstrap.md` (regras do trabalho) e `ESPECIFICACAO.md` (o jogo).
+Leia também `prompts/sargento-bootstrap.md` (regras do trabalho; fica na pasta de cima, fora do repositório) e `ESPECIFICACAO.md` (o jogo).
 
 ## Onde parou
 
@@ -15,7 +15,10 @@ Leia também `prompts/sargento-bootstrap.md` (regras do trabalho) e `ESPECIFICAC
 | 5 a 7 | – | Jogo completo, som, acabamento |
 
 - Nada foi instalado no cartão SD: a 0.3.0 só foi para a memória, e some ao sair do jogo.
-- Código em `git@github.com:jdosaraiva/sargento.git`. Commit e push só com pedido.
+- Código no GitHub, público: https://github.com/jdosaraiva/sargento, branch `main`. A 0.3.0 é o primeiro commit (31/12/2026).
+- Commit e push só com pedido. O nome e o e-mail do autor estão configurados neste repositório; num clone novo, conferir antes do primeiro commit.
+- Como o repositório é público, não pôr nele senhas, chaves nem o endereço do Wii.
+- Ainda não há `README.md`: está previsto para a etapa 7.
 - `sarnentos/` e `sarpente/` não foram alterados.
 
 ## Primeiro passo ao retomar
@@ -74,6 +77,7 @@ A bateria de sobra vale só para as partidas sem vida perdida, e conta as bateri
 
 | Arquivo | O que é |
 | --- | --- |
+| `ESPECIFICACAO.md` | O jogo: regras, missões, telas e etapas |
 | `source/config.h` | Todos os números ajustáveis |
 | `source/mapas_dados.c` | Os mapas, em texto |
 | `source/missao.c` | Regras: bateria, jato, cargas, bichos, resgates |
