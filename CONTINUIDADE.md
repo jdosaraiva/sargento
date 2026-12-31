@@ -18,7 +18,7 @@ Leia também `prompts/sargento-bootstrap.md` (regras do trabalho; fica na pasta 
 - Código no GitHub, público: https://github.com/jdosaraiva/sargento, branch `main`. A 0.3.0 é o primeiro commit (31/12/2026).
 - Commit e push só com pedido. O nome e o e-mail do autor estão configurados neste repositório; num clone novo, conferir antes do primeiro commit.
 - Como o repositório é público, não pôr nele senhas, chaves nem o endereço do Wii.
-- Ainda não há `README.md`: está previsto para a etapa 7.
+- O `README.md` já existe; atualizar a tabela de etapas a cada versão e revisar tudo na etapa 7.
 - `sarnentos/` e `sarpente/` não foram alterados.
 
 ## Primeiro passo ao retomar
